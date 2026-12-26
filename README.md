@@ -76,5 +76,5 @@ mpirun --oversubscribe -np 11 ./filosofos-cam    # 5 filósofos + 5 tenedores + 
 
 ## Autor
 
-Eduardo Barea Moreno
+Eduardo Barea Moreno.
 Perfil de LinkedIn: www.linkedin.com/in/eduardo-barea-moreno-759442457
